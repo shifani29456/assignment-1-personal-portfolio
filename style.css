@@ -1,0 +1,248 @@
+body{
+    font-family:Oswald ;
+}
+@font-face {
+    font-family:Oswald ;
+    src: url(fonts/Oswald/Oswald-VariableFont_wght.ttf);
+} 
+ .float-left {
+    float: left;
+}
+.color-blue{
+    color: #37658F;
+}
+.w-50 {
+    width: 50%;
+}
+.p-20 {
+    padding: 20px;
+}
+#my-profile {
+    width: 80%;
+    height: 200px;
+    background-color:#18487B;
+    margin: 0 auto;
+    padding-top: 20px;
+    padding-bottom:70px ;
+    position: relative;
+    text-align: center;
+    border-radius: 20px;
+}
+#my-profile h1 {
+    color: white;
+    margin: 0 0 20px 0;
+    font-size: 50px;
+}
+#my-profile h2 {
+    color: #B1D9FF;
+margin:0 0 20px 0 ;
+    font-size: 22px;
+
+}
+.links {
+    width: 100%;
+    position: absolute;
+    bottom: 30px;
+    left: 0%;    
+}
+.links a {
+    color: white;
+    background-color: #37658F;
+    border-radius: 20px;
+    display: inline-block;
+    margin: 0 5px;
+    padding: 15px 15px;
+}
+#about-me {
+    width: 90%;
+    height: 350px;
+    margin-top: 20px;
+    margin-left: 140px;
+    box-sizing: border-box;
+    border-radius: 20px;
+}
+#about-me h3 {
+    color: #0B3D73;
+    margin-top: 0px;
+    margin-left: 30px;
+    position: relative;
+    top: 20px;
+    font-size: 30px;
+    font-weight: bold;
+    text-align: left;
+}
+#about-me .profile-pic {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    margin: 40px 30px;
+    float: left;
+}
+p{
+    color: black;
+   margin-left: 230px;
+   padding-top: 15px;
+   text-align: left;
+   font-size: 20px;
+}
+.github-btn {
+    display: inline-block;
+    padding: 15px 30px;
+    background-color: #007bff;
+    color: white;
+    text-decoration: none;
+    border-radius: 15px;
+    font-size: 20px;
+}
+#skills {
+    width: 90%;
+    height: 300px;
+    margin-top: 20px;
+    margin-left: 80px;
+    box-sizing: border-box;
+    border-radius: 20px;
+}
+.skills-container {
+    box-sizing: border-box;
+    left: 70px;
+    position: relative;
+}
+#skills h3{
+    color: #0B3D73;
+    font-size: 30px;
+    font-weight: 900;
+    position: relative;
+    left: 40px;
+}
+ #skills p {
+    color: black;
+    margin-left: 90px;
+    margin-top: 15px;
+    text-align: left;
+}
+.item {
+    width:22%;
+    height: 140px;
+    box-sizing: border-box;
+    padding: 20px;
+    background-color: #f0f0f0;
+    border-radius: 10px;
+    float: left;
+    text-align: left;
+    margin-right: 1%;
+    font-size: 14px;
+}
+#skills p {
+    text-align: left;
+    margin-left: 20px;
+    padding-top: 10px;    
+}
+.item h3 {
+    margin-top: 0;
+    
+}
+.item p {
+margin: 0;
+
+}
+#experience {
+    width: 90%;
+    margin: 20px auto;
+    box-sizing: border-box;
+    border-radius: 15px;
+}
+.exp-item {
+    width: 95%;
+    box-sizing: border-box;
+    padding: 25px;
+    background-color: #f0f0f0;
+    border-radius: 10px;
+    margin: 25px auto;
+    text-align: left;
+}
+#experience h2 {
+    color: #0B3D73;
+    font-weight: bold;
+    text-align: left;
+    padding-top: 20px;
+    padding-bottom: 15px;
+    margin-left: 40px;
+    font-size: 28px;
+}
+#experience h3 {
+    color: black;
+    margin-top: 25px;
+    margin-bottom: 15px;
+    font-size: 20px;
+}
+#experience img {
+    width: 5%;
+    height: 70px;
+    float: left;
+    margin-right: 20px;
+    padding-top: 20px;
+    border-radius: 10px;
+   
+}
+.exp-item p {
+    color: black;
+    display: block;
+    margin-top:10px;
+    margin-left: 100px;
+    clear: both;
+    font-size: 16px;
+}
+#contact{
+  width:85%;
+  height: 300px;
+  box-sizing: border-box;
+  background-color:#18487B;
+  border-radius: 20px;
+  margin: 20px auto
+}
+#contact h3{
+    color: white;
+   position: relative;
+   left: 35px;
+   top: 20px;
+    font-size: 30px;
+}
+#contact p{
+    color: white;
+    font-size: 20px;
+    line-height: 30px;
+    margin-top: 40px;
+    margin-bottom: 70px;
+    margin-left:38px ;
+}
+.contact-links a{
+   background-color: #37658F;
+   border-radius: 10px;
+    padding: 20px 20px;
+    margin-top: 40px;
+    margin-left: 30px;
+    border: radius 10px;
+    color: white;
+    font-size:16px
+}
+.copyright{
+    width: 86%;
+    height: 100px;
+    background-color: #153a7a;
+    margin-top: 20px;
+    margin-left: 105px;
+    border-radius: 20px;
+}
+.copyright p {
+    color: white;
+    margin: 0;
+    font-size: 25px;
+    text-align: center;
+}
+
+.text-left {
+    text-align: left;
+}
+.m-auto {
+    margin: auto;
+}
